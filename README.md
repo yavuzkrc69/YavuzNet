@@ -2,6 +2,8 @@
 
 Course project for **Web Design and Programming** (İstanbul Topkapı University, Department of Computer Engineering).
 
+**GitHub Repository:** https://github.com/yavuzkrc69/YavuzNet
+
 ## Folder Structure
 
 ```text
