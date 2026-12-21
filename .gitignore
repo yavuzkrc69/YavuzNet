@@ -1,0 +1,15 @@
+# Dependencies & build artifacts
+SourceCode/frontend/node_modules/
+SourceCode/frontend/dist/
+SourceCode/backend/target/
+Submission_Ready/
+
+# Secrets (never commit real Firebase service account key)
+**/firebase-service-account.json
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
